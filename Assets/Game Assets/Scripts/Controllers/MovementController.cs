@@ -30,7 +30,7 @@ public class MovementController : MonoBehaviour
             PersonView person = people[i];
             Seat seat = targetSeats[i];
             float delay = i * staggerDelay;
-
+            Debug.Log($"Animating {person.name} to seat {seat.name} with delay {delay}");
             AnimateWalkToSeat(person, seat, startPosition, delay, () =>
             {
                 completed++;
